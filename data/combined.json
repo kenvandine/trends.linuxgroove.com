@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-23T19:45:48Z",
+    "last_updated": "2026-11-30T20:44:52Z",
     "sources": [
       "Cloudflare",
       "DAP",
@@ -25,7 +25,7 @@
     ],
     "date_range": {
       "from": "2018-12-31",
-      "to": "2026-11-16"
+      "to": "2026-11-23"
     },
     "fields": [
       "linux_share",
@@ -40383,6 +40383,19 @@
       "windows_share": 84.15,
       "mac_share": 7.72,
       "other_share": 0.94
+    },
+    {
+      "source": "Firefox",
+      "date": "2026-11-23",
+      "linux_share": 7.09,
+      "details": {
+        "Linux-6.x": 2.2,
+        "Linux-7.x": 3.77,
+        "Linux Other": 1.11
+      },
+      "windows_share": 84.31,
+      "mac_share": 7.67,
+      "other_share": 0.93
     }
   ]
 }
