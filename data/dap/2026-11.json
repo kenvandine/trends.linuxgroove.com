@@ -1,0 +1,18 @@
+[
+  {
+    "source": "DAP",
+    "date": "2026-11-01",
+    "linux_share": 4.31,
+    "details": {
+      "Linux": 4.31,
+      "Windows": 46.33,
+      "macOS": 10.58,
+      "ChromeOS": 1.23,
+      "Mobile (Android/iOS)": 36.47
+    },
+    "windows_share": 46.33,
+    "mac_share": 10.58,
+    "chromeos_share": 1.23,
+    "other_share": 37.55
+  }
+]

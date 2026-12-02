@@ -1,0 +1,18 @@
+[
+  {
+    "source": "Cloudflare",
+    "date": "2026-11-01",
+    "linux_share": 4.01,
+    "details": {
+      "Linux": 4.01,
+      "Windows": 38.18,
+      "macOS": 0.0,
+      "Android": 29.93,
+      "iOS": 16.09,
+      "Other": 0.0
+    },
+    "windows_share": 38.18,
+    "mac_share": 0.0,
+    "other_share": 46.01
+  }
+]
