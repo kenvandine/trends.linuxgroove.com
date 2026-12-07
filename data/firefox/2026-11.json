@@ -1,6 +1,19 @@
 [
   {
     "source": "Firefox",
+    "date": "2026-11-30",
+    "linux_share": 7.1,
+    "details": {
+      "Linux-6.x": 2.14,
+      "Linux-7.x": 3.86,
+      "Linux Other": 1.1
+    },
+    "windows_share": 84.35,
+    "mac_share": 7.63,
+    "other_share": 0.92
+  },
+  {
+    "source": "Firefox",
     "date": "2026-11-23",
     "linux_share": 7.09,
     "details": {
